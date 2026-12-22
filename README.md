@@ -17,4 +17,4 @@ Full-stack developer from Egypt. Second-year Cybersecurity student at the Facult
 - React, Next.js, Angular, Node.js, FastAPI, Flutter
 - MongoDB, MySQL, PostgreSQL, Redis, Docker
 
-[Portfolio](https://mohamed-dev-portfolio.vercel.app) | [LinkedIn](https://linkedin.com/in/mohammed-maklad-469557381)
+[Portfolio](https://mohamed-dev-portfolio.vercel.app) | [LinkedIn]([https://www.linkedin.com/in/muhammeddev-2992006-up/])
